@@ -1,0 +1,276 @@
+/* ============================================
+   India Tennis Authority — Blue & Orange Theme
+   ============================================ */
+
+:root {
+  --ita-blue: #1e3a5f;
+  --ita-blue-light: #2a5a8f;
+  --ita-blue-dark: #122a4a;
+  --ita-orange: #e8832a;
+  --ita-orange-light: #f09a4a;
+  --ita-orange-dark: #d06e1a;
+  --ita-green: #2d8b4e;
+  --ita-white: #ffffff;
+  --ita-gray-light: #f1f5f9;
+  --ita-gray: #94a3b8;
+}
+
+/* === Header / Nav === */
+.nav {
+  background: var(--ita-blue-dark) !important;
+  border-bottom: 3px solid var(--ita-orange) !important;
+}
+
+.nav .logo,
+.nav .logo a {
+  color: var(--ita-white) !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.02em;
+  font-size: 0 !important;
+}
+
+.nav .logo img {
+  height: 40px !important;
+  width: 40px !important;
+  border-radius: 50%;
+  object-fit: cover;
+  transform: scale(1.15);
+  clip-path: circle(50%);
+}
+
+#menu a {
+  color: rgba(255, 255, 255, 0.85) !important;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  transition: color 0.2s ease;
+}
+
+#menu a:hover,
+#menu .active {
+  color: var(--ita-orange) !important;
+}
+
+/* === Homepage / Post List === */
+.post-entry {
+  border: none !important;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  margin-bottom: 1.5rem;
+}
+
+.post-entry:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.entry-cover {
+  border-radius: 12px 12px 0 0;
+  overflow: hidden;
+}
+
+.entry-cover img {
+  transition: transform 0.3s ease;
+}
+
+.post-entry:hover .entry-cover img {
+  transform: scale(1.03);
+}
+
+.entry-header h2 {
+  font-weight: 800 !important;
+  line-height: 1.2;
+}
+
+.entry-header h2 a {
+  color: var(--ita-blue-dark) !important;
+}
+
+.entry-header h2 a:hover {
+  color: var(--ita-blue-light) !important;
+}
+
+/* === Category & Tag Pills === */
+.post-tags a,
+.terms-tags a {
+  background: var(--ita-blue-light) !important;
+  color: var(--ita-white) !important;
+  border: none !important;
+  border-radius: 20px;
+  padding: 4px 14px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  transition: background 0.2s ease;
+}
+
+.post-tags a:hover,
+.terms-tags a:hover {
+  background: var(--ita-orange) !important;
+}
+
+/* === Single Post === */
+.post-title {
+  font-weight: 900 !important;
+  font-size: 2.4rem !important;
+  line-height: 1.15 !important;
+  color: var(--ita-blue-dark) !important;
+}
+
+.post-content h2 {
+  color: var(--ita-blue-dark);
+  font-weight: 800;
+  border-bottom: 3px solid var(--ita-orange);
+  padding-bottom: 0.3rem;
+  margin-top: 2rem;
+}
+
+.post-content h3 {
+  color: var(--ita-blue);
+  font-weight: 700;
+}
+
+.post-content a {
+  color: var(--ita-blue-light);
+  text-decoration: underline;
+  text-decoration-color: var(--ita-orange);
+  text-underline-offset: 3px;
+  transition: color 0.2s ease;
+}
+
+.post-content a:hover {
+  color: var(--ita-orange);
+}
+
+/* === Accent Bar on Post Meta === */
+.post-meta {
+  color: var(--ita-gray) !important;
+  font-weight: 500;
+}
+
+/* === Footer === */
+.footer {
+  background: var(--ita-blue-dark) !important;
+  color: rgba(255, 255, 255, 0.7) !important;
+  border-top: 3px solid var(--ita-orange) !important;
+}
+
+.footer a {
+  color: var(--ita-orange-light) !important;
+}
+
+/* === Category Page Headers === */
+.terms-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+
+/* === Screen Reader Only (for SEO H1) === */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* === Hero Banner === */
+.hero-banner {
+  border: none !important;
+  border-radius: 12px;
+  overflow: hidden;
+  padding: 0 !important;
+  margin-bottom: 1.5rem;
+}
+
+.hero-banner-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+}
+
+/* === Breadcrumbs === */
+.breadcrumbs a {
+  color: var(--ita-blue-light);
+}
+
+.breadcrumbs a:hover {
+  color: var(--ita-orange);
+}
+
+/* === Selection Highlight === */
+::selection {
+  background: var(--ita-orange);
+  color: var(--ita-white);
+}
+
+/* === Cover Image Gradient Overlay === */
+.entry-cover {
+  position: relative;
+}
+
+.entry-cover::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 40%;
+  background: linear-gradient(transparent, rgba(15, 36, 64, 0.6));
+  pointer-events: none;
+}
+
+
+/* === Scrollbar Accent === */
+::-webkit-scrollbar-thumb {
+  background: var(--ita-blue-light);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ita-orange);
+}
+
+/* === Dark Mode Overrides === */
+.dark .nav {
+  background: #0a1628 !important;
+}
+
+.dark .post-entry {
+  background: #1e293b;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.dark .entry-header h2 a {
+  color: var(--ita-white) !important;
+}
+
+.dark .entry-header h2 a:hover {
+  color: var(--ita-orange-light) !important;
+}
+
+.dark .post-title {
+  color: var(--ita-white) !important;
+}
+
+.dark .post-content h2 {
+  color: #e2e8f0;
+}
+
+.dark .post-content h3 {
+  color: #cbd5e1;
+}
+
+.dark .footer {
+  background: #0a1628 !important;
+}

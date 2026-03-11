@@ -1,0 +1,55 @@
+baseURL = "https://tennis-in-india.com/"
+languageCode = "en-us"
+title = "Tennis in India"
+theme = "PaperMod"
+paginate = 10
+enableRobotsTXT = true
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[params]
+  description = "India's most focused tennis coverage - tracking Indian players, women's tennis, junior talent, and tournaments."
+  author = "Tennis in India"
+  env = "production"
+
+  [params.label]
+    text = ""
+    icon = "images/favicon-source.webp"
+    iconHeight = 40
+
+  [params.cover]
+    hidden = false
+    hiddenInList = false
+    hiddenInSingle = false
+    linkFullImages = true
+    responsiveImages = true
+
+  [params.homeInfoParams]
+    Title = ""
+    Content = ""
+
+  [params.assets]
+    disableFingerprinting = false
+
+[menu]
+  [[menu.main]]
+    identifier = "home"
+    name = "Home"
+    url = "/"
+    weight = 10
+  [[menu.main]]
+    identifier = "men"
+    name = "Men's Tennis"
+    url = "/categories/mens-tennis/"
+    weight = 20
+  [[menu.main]]
+    identifier = "women"
+    name = "Women's Tennis"
+    url = "/categories/womens-tennis/"
+    weight = 30
+  [[menu.main]]
+    identifier = "youth"
+    name = "Youth Tennis"
+    url = "/categories/youth-tennis/"
+    weight = 40
