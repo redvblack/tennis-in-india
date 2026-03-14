@@ -1,6 +1,6 @@
 ---
 title: "Top Indian Junior Tennis Players to Watch in 2026"
-description: "A guide to the most promising Indian junior tennis players in 2026, from ITF Junior standouts to rising stars in the domestic circuit."
+description: "A guide to the most promising Indian junior tennis players in 2026, from ITF Junior standouts to rising stars in the domestic circuit, plus the academies and pathways shaping their careers."
 date: 2026-03-03
 categories: ["Youth Tennis"]
 tags: ["Junior Tennis", "Indian Tennis Prospects", "ITF Juniors", "2026"]
@@ -21,7 +21,7 @@ The ITF Junior rankings now regularly feature multiple Indian players, a signifi
 
 ## Maaya Rajeshwaran Iyer
 
-The headline name in Indian junior tennis, Maaya has established herself as one of the most exciting prospects in Asian tennis. Her aggressive baseline game, built around a powerful forehand and increasingly reliable backhand, has produced results at the highest levels of junior competition.
+The headline name in Indian junior tennis, [Maaya](/posts/maaya-rajeshwaran-profile/) has established herself as one of the most exciting prospects in Asian tennis. Her aggressive baseline game, built around a powerful forehand and increasingly reliable backhand, has produced results at the highest levels of junior competition.
 
 What sets Maaya apart is the completeness of her game. While many juniors rely on one or two weapons, she has the versatility to compete from the baseline, at the net, and in transition. Her movement is exceptional for her age, and her competitive temperament — fierce but controlled — suggests she can handle the pressures that come with rising expectations.
 
@@ -49,7 +49,7 @@ These players often fly under the radar because their games don't produce the hi
 
 Indian girls' junior tennis has genuine depth in 2026. Behind Maaya Rajeshwaran Iyer, several young players are producing results on the domestic and international circuits that suggest India's women's pipeline is healthier than it's ever been.
 
-These players benefit from the trailblazing of Sania Mirza, the sustained professionalism of Ankita Raina, and the recent breakthrough of Vaishnavi Adkar. Having visible role models at the professional level makes the dream of a tennis career tangible rather than abstract.
+These players benefit from the trailblazing of Sania Mirza, the sustained professionalism of [Ankita Raina](/posts/ankita-raina-profile/), and the recent [breakthrough of Vaishnavi Adkar](/posts/vaishnavi-adkar-breakthrough/). Having visible role models at the professional level makes the dream of a tennis career tangible rather than abstract.
 
 The variety of playing styles among India's top junior girls is encouraging. Some favor power, others rely on consistency and court coverage, and a few show the tactical sophistication that marks out potential top-level players. This diversity suggests that Indian coaching is developing well-rounded players rather than forcing everyone into the same mold.
 

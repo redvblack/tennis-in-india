@@ -3,3 +3,5 @@ public/
 .DS_Store
 *.swp
 *.swo
+.hugo_build.lock
+.wrangler/

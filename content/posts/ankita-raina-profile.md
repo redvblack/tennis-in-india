@@ -67,7 +67,7 @@ Despite these obstacles, Raina has maintained a professional career of remarkabl
 
 ## Legacy
 
-When the history of Indian women's tennis is written, Ankita Raina's chapter will be defined by words like durability, reliability, and quiet excellence. She may not be the most decorated Indian woman to play professional tennis, but she has been one of the most important — bridging the gap between Sania Mirza's era and the new generation led by players like Vaishnavi Adkar.
+When the history of Indian women's tennis is written, Ankita Raina's chapter will be defined by words like durability, reliability, and quiet excellence. She may not be the most decorated Indian woman to play professional tennis, but she has been one of the most important — bridging the gap between Sania Mirza's era and the new generation led by players like [Vaishnavi Adkar](/posts/vaishnavi-adkar-breakthrough/).
 
 Her legacy is measured not just in wins and ranking points but in the path she has maintained for those who follow. By competing consistently at the international level for years, she has kept Indian women's tennis visible and viable on the world stage.
 

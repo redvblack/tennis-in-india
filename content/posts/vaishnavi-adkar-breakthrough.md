@@ -1,5 +1,5 @@
 ---
-title: "Vaishnavi Adkar's W100 Bengaluru Breakthrough — A New Era for Indian Women's Tennis"
+title: "Vaishnavi Adkar's W100 Bengaluru Breakthrough"
 description: "How Vaishnavi Adkar's breakthrough performance at the W100 Bengaluru signals a new chapter for Indian women's tennis and what it means for her career trajectory."
 date: 2026-03-09
 categories: ["Women's Tennis"]
@@ -47,7 +47,7 @@ Physically, the transition from junior and ITF tennis to the WTA Tour is demandi
 
 ## What It Means for Indian Women's Tennis
 
-Adkar's breakthrough doesn't exist in isolation. It's part of a broader trend that sees Indian women competing more regularly and more successfully on the international circuit. Ankita Raina's sustained presence on the ITF circuit, combined with the emergence of younger players in the junior ranks, suggests that Indian women's tennis is building genuine depth.
+Adkar's breakthrough doesn't exist in isolation. It's part of a broader trend that sees Indian women competing more regularly and more successfully on the international circuit. [Ankita Raina's](/posts/ankita-raina-profile/) sustained presence on the ITF circuit, combined with the [emergence of younger players in the junior ranks](/posts/top-indian-junior-players/), suggests that Indian women's tennis is building genuine depth.
 
 This matters because depth creates sustainability. When one player carries an entire country's hopes, the pressure can be overwhelming and the impact of injury or loss of form devastating. When multiple players are competing internationally, the ecosystem becomes self-reinforcing — younger players have role models to follow, and the national team (Billie Jean King Cup) becomes more competitive.
 

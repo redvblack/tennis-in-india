@@ -23,7 +23,7 @@ Behind Nagal, the men's pipeline is developing. Sasikumar Mukund and Ramkumar Ra
 
 ## Davis Cup: India's Team Ambitions
 
-India's Davis Cup campaigns have been a source of national pride and occasional heartbreak. The tie against the Netherlands, scheduled for later this year, represents a significant test of India's team depth. Davis Cup tennis demands a different mentality from individual tour play — the pressure of representing your country, the best-of-five format, and the home crowd all create a unique crucible.
+India's Davis Cup campaigns have been a source of national pride and occasional heartbreak. The [tie against the Netherlands](/posts/india-davis-cup-preview/), scheduled for later this year, represents a significant test of India's team depth. Davis Cup tennis demands a different mentality from individual tour play — the pressure of representing your country, the best-of-five format, and the home crowd all create a unique crucible.
 
 India's Davis Cup squad typically revolves around Nagal in singles, with the doubles pairing drawing from Rohan Bopanna's vast experience (when available) and younger combination options. The team's ability to compete with mid-tier tennis nations — and occasionally upset stronger ones — speaks to the fighting spirit that characterizes Indian tennis.
 
@@ -31,13 +31,13 @@ India's Davis Cup squad typically revolves around Nagal in singles, with the dou
 
 Perhaps the most exciting development in Indian tennis is the rapid rise of the women's game. Where once Indian women's tennis began and ended with Sania Mirza, 2026 sees multiple Indian women competing credibly on the international circuit.
 
-Vaishnavi Adkar's breakthrough at the W100 in Bengaluru signaled the arrival of a genuine talent. Her game — aggressive, confident, and increasingly polished — has drawn comparisons to the fearless ball-striking that defined Mirza's early career. But Adkar is forging her own path, with a modern baseline game suited to today's faster courts.
+[Vaishnavi Adkar's breakthrough at the W100 in Bengaluru](/posts/vaishnavi-adkar-breakthrough/) signaled the arrival of a genuine talent. Her game — aggressive, confident, and increasingly polished — has drawn comparisons to the fearless ball-striking that defined Mirza's early career. But Adkar is forging her own path, with a modern baseline game suited to today's faster courts.
 
-Ankita Raina continues to be the steady heartbeat of Indian women's tennis. Her consistency on the ITF circuit, combined with her doubles prowess, makes her invaluable for Billie Jean King Cup ties. Raina's longevity and professionalism set the standard for the younger players coming through.
+[Ankita Raina](/posts/ankita-raina-profile/) continues to be the steady heartbeat of Indian women's tennis. Her consistency on the ITF circuit, combined with her doubles prowess, makes her invaluable for Billie Jean King Cup ties. Raina's longevity and professionalism set the standard for the younger players coming through.
 
 ## Junior Tennis: The Future Is Bright
 
-India's junior tennis pipeline is producing talent at a rate not seen before. Maaya Rajeshwaran Iyer has emerged as one of the most exciting prospects in Asian junior tennis, with results at ITF Junior events that suggest a player capable of making the transition to professional tennis.
+India's junior tennis pipeline is producing talent at a rate not seen before. [Maaya Rajeshwaran Iyer](/posts/maaya-rajeshwaran-profile/) has emerged as one of the most exciting prospects in Asian junior tennis, with results at ITF Junior events that suggest a player capable of making the transition to professional tennis.
 
 The depth of Indian junior tennis is arguably more impressive than any individual result. Multiple Indian juniors are now competing regularly at international events, gaining the experience and exposure that previous generations lacked. The AITA's development programs, combined with private academies across the country, are creating a broader base of competitive players.
 
@@ -52,7 +52,7 @@ The Chennai Open's legacy continues to influence Indian tennis culture, even as 
 Several storylines will define Indian tennis this year:
 
 - **Nagal's ranking push** — Can he establish himself firmly in the top 75 and secure direct entry to all four Grand Slams?
-- **Adkar's development** — Will her W100 breakthrough translate into consistent WTA-level results?
+- **Adkar's development** — Will her [W100 breakthrough](/posts/vaishnavi-adkar-breakthrough/) translate into consistent WTA-level results?
 - **Davis Cup** — India's ties this year will test the team's depth and ambition.
 - **Junior Grand Slams** — Watch for Indian juniors at Roland Garros and Wimbledon, where the pathway to professional tennis becomes visible.
 - **Domestic tournaments** — The quality and quantity of professional events hosted in India continues to grow, benefiting players and fans alike.

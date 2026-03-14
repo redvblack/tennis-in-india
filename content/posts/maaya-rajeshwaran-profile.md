@@ -53,7 +53,7 @@ The gap between junior tennis and the professional tour is the most treacherous 
 
 For Maaya, the transition will require careful management. The temptation to rush onto the professional circuit must be balanced against the need to continue developing physically and technically. Many successful professionals — including several current top-20 players — spent their late teenage years mixing junior and low-level professional events, gradually increasing the competitive level as their games matured.
 
-The ITF World Tennis Tour, with its tiered structure of W15, W25, W50, and W100 events, provides a natural pathway. Starting at the lower levels and progressively moving up as ranking and results allow is the proven route for most players who lack the resources to parachute directly into WTA events.
+The ITF World Tennis Tour, with its tiered structure of W15, W25, W50, and [W100 events](/posts/vaishnavi-adkar-breakthrough/), provides a natural pathway. Starting at the lower levels and progressively moving up as ranking and results allow is the proven route for most players who lack the resources to parachute directly into WTA events.
 
 ## What India Needs From Maaya
 
