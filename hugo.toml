@@ -69,6 +69,11 @@ enableMissingTranslationPlaceholders = false
       name = "युवा टेनिस"
       url = "/hi/categories/youth-tennis/"
       weight = 40
+    [[languages.hi.menu.main]]
+      identifier = "schedule"
+      name = "शेड्यूल"
+      url = "/hi/schedule/"
+      weight = 45
 
 [outputs]
   home = ["HTML", "RSS", "JSON"]
