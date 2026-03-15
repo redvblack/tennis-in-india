@@ -17,4 +17,4 @@ draft: false
 
 ---
 
-Indian Wells का ATP Final इस बार Daniil Medvedev और Jannik Sinner के बीच है — दोनों ने semifinals में शानदार जीत दर्ज की। Medvedev ने Carlos Alcaraz को हराया तो Sinner ने Alexander Zverev को। यह rivalry हमेशा entertaining tennis देती है, और hardcourt पर दोनों के games एक-दूसरे को perfectly challenge करते हैं। Sinner की consistent form उन्हें favourite बनाती है, लेकिन Medvedev का tactical game किसी भी दिन upset कर सकता है।
+Indian Wells का ATP Final इस बार Daniil Medvedev और Jannik Sinner के बीच है — दोनों ने semifinals में शानदार जीत दर्ज की। Medvedev ने Carlos Alcaraz को हराया तो Sinner ने Alexander Zverev को। यह rivalry हमेशा entertaining tennis देती है, और hardcourt पर दोनों का game एक-दूसरे को perfectly counter करता है। Sinner की consistent form उन्हें favourite बनाती है, लेकिन Medvedev का tactical game किसी भी दिन पासा पलट सकता है।

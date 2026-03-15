@@ -21,7 +21,7 @@ draft: false
 
 ### भारतीय खिलाड़ी: Karan Singh
 
-Kolkata की home crowd के सामने **Karan Singh** ने final तक शानदार सफर तय किया, लेकिन Australia के Philip Sekulic ने experience का फ़ायदा उठाया। पहला set Sekulic ने dominate किया (6–1), मगर दूसरे set में Karan ने ज़बरदस्त fight back दिखाया और मुकाबला tiebreak तक खींचा। हार ज़रूर हुई, लेकिन इस तरह के tournaments में deep run बनाना Karan के लिए बेहद positive sign है।
+Kolkata की home crowd के सामने **Karan Singh** ने final तक शानदार सफर तय किया, लेकिन Australia के Philip Sekulic ने experience का फ़ायदा उठाया। पहला set Sekulic ने dominate किया (6–1), मगर दूसरे set में Karan ने ज़बरदस्त fight back दिखाया और मुकाबला tiebreak तक खींचा। हार ज़रूर हुई, लेकिन ऐसे tournaments में deep run बनाना Karan के लिए बेहद positive sign है।
 
 ---
 

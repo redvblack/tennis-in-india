@@ -19,4 +19,4 @@ draft: false
 
 ### भारतीय खिलाड़ी: Aryan Shah
 
-**Aryan Shah** Mexico के Morelos Challenger में Round of 32 के लिए तैयार हैं, जहां उनका सामना local player Rodrigo Alujas से होगा। Challenger circuit पर हर match एक सीखने का मौका है, और Shah जैसे upcoming Indian players के लिए international exposure बेहद ज़रूरी है। Mexico में crowd support Alujas के साथ होगा, तो Shah को अपने game पर 100% focus रखना होगा।
+**Aryan Shah** Mexico के Morelos Challenger में Round of 32 के लिए तैयार हैं, जहां उनका सामना local player Rodrigo Alujas से होगा। Challenger circuit पर हर match matter करता है, और Shah जैसे upcoming Indian players के लिए यह international exposure बेहद ज़रूरी है। Mexico में crowd support Alujas के साथ होगा, तो Shah को अपने game पर 100% focus रखना होगा।

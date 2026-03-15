@@ -19,4 +19,4 @@ draft: false
 
 ### भारतीय खिलाड़ी: Sahaja Yamalapalli
 
-पिछले round में Rika Yamamoto को 6–0 6–0 से उड़ाने के बाद **Sahaja Yamalapalli** का confidence sky-high होगा। अगला challenge Slovakia की Viktoria Morvayova हैं। Sahaja की recent form देखते हुए यह उनके लिए एक बड़ा मौका है main draw में qualify करने का। अगर वो इसी तरह aggressive और consistent खेलती रहीं, तो Morvayova के लिए मुश्किल रात हो सकती है।
+पिछले round में Rika Yamamoto को 6–0 6–0 से उड़ाने के बाद **Sahaja Yamalapalli** का confidence sky-high होगा। अगला challenge Slovakia की Viktoria Morvayova हैं। Sahaja की recent form देखते हुए यह उनके लिए एक बड़ा मौका है main draw में qualify करने का। अगर वो इसी तरह aggressive और consistent खेलती रहीं, तो Morvayova के लिए मुश्किल match हो सकता है।

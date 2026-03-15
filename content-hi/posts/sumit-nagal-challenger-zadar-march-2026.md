@@ -19,4 +19,4 @@ draft: false
 
 ### भारतीय खिलाड़ी: Sumit Nagal
 
-भारत के नंबर एक singles खिलाड़ी **Sumit Nagal** का अगला मुकाबला Croatia के Zadar Challenger में Austria के Lukas Neumayer से है। Red clay पर खेला जाने वाला यह match Nagal के लिए important है — clay season की शुरुआत में ranking points बटोरने का मौका। Neumayer एक talented young player हैं, तो यह आसान नहीं होगा, लेकिन Nagal का experience और clay पर उनका solid game उन्हें slight edge देता है।
+भारत के नंबर एक singles खिलाड़ी **Sumit Nagal** का अगला मुकाबला Croatia के Zadar Challenger में Austria के Lukas Neumayer से है। Red clay पर खेला जाने वाला यह match Nagal के लिए important है — clay season की शुरुआत में ranking points बटोरने का मौका। Neumayer एक talented young player हैं, तो यह आसान नहीं होगा, लेकिन Nagal का experience और clay पर solid game उन्हें slight edge देता है।

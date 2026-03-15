@@ -21,7 +21,7 @@ draft: false
 
 ### भारतीय खिलाड़ी: Sahaja Yamalapalli
 
-क्या बात है! **Sahaja Yamalapalli** ने Japan की Rika Yamamoto को उनकी ही धरती पर double bagel (6–0 6–0) दे दिया। यह performance कुछ और ही level की थी — Sahaja ने पूरे match में सिर्फ 17 points concede किए। Return game especially outstanding रहा, जहां उन्होंने 61% first serve return points और 83% second serve return points convert किए। इस तरह का dominant display बताता है कि Sahaja serious form में हैं।
+क्या बात है! **Sahaja Yamalapalli** ने Japan की Rika Yamamoto को उनकी ही धरती पर double bagel (6–0 6–0) दे दिया। यह performance कुछ और ही level का था — Sahaja ने पूरे match में सिर्फ 17 points concede किए। Return game especially outstanding रहा, जहां उन्होंने 61% first serve return points और 83% second serve return points convert किए। ऐसा dominant display बताता है कि Sahaja serious form में हैं।
 
 ---
 
